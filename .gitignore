@@ -1,0 +1,8 @@
+*.img
+*.key
+*.log
+.env
+secure-container.img
+/mnt/
+/srv/
+
